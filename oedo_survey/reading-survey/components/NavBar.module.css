@@ -1,0 +1,45 @@
+.nav {
+  background: #fff;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.inner {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  height: 56px;
+}
+.logo {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--green-deep);
+  white-space: nowrap;
+}
+.tabs {
+  display: flex;
+  gap: 2px;
+  overflow-x: auto;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.tabs::-webkit-scrollbar { display: none; }
+.tab {
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  color: var(--text-muted);
+  white-space: nowrap;
+  transition: all 0.15s;
+  font-weight: 400;
+}
+.tab:hover { background: var(--green-light); color: var(--green-deep); }
+.active {
+  background: var(--green-light);
+  color: var(--green);
+  font-weight: 500;
+}
